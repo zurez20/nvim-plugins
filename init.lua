@@ -27,6 +27,8 @@ vim.opt.rtp:prepend(lazypath)
 local plugins = {
   -- Add the Tokyo Night plugin here
   { 
+  -- use Kanagawa.nvim that is good to
+  --rebelot/kanagawa.nvim
     "folke/tokyonight.nvim", 
     lazy = false, -- Load immediately at startup
     priority = 1000, -- Load this before other plugins
